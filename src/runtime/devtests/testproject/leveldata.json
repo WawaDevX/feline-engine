@@ -1,0 +1,42 @@
+{
+  "settings": {
+    "bgcolor": "#ffffff"
+  },
+  "scenes": {
+    "scene1": {
+      "entities": [
+        {
+          "id": 1,
+          "components": {
+            "Text": {
+              "value": "cool thing"
+            },
+            "Transform": {
+              "x": 0,
+              "y": 0
+            },
+            "Name": {
+              "value": "Player"
+            },
+            "Script": {
+              "value": "test.lua"
+            }
+
+          }
+        },
+        {
+          "id": 2,
+          "components": {
+            "Text": {
+              "value": "hello\n"
+            },
+            "Transform": {
+              "x": 0,
+              "y": 0
+            }
+          }
+        }
+      ]
+    }
+  }
+}

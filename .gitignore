@@ -1,0 +1,44 @@
+# Binaries for programs and plugins
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+
+# Output of the go coverage tool
+*.coverprofile
+
+# Go workspace and build artifacts
+bin/
+/pkg/
+
+# Dependency directories
+vendor/
+
+# IDE/editor files
+.vscode/
+*.code-workspace
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Generated files
+*.log
+*.tmp
+
+# Runtime files
+*.pid
+*.seed
+
+# Ignore compiled packages and temp files
+*_flymake.*
+
+# Local env files
+.env
+.env.*
+
+# Cache directories
+.cache/
