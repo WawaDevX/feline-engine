@@ -26,7 +26,7 @@ Clone the repo and build it:
 ```bash
 git clone https://github.com/WawaDevX/feline-engine.git
 cd feline-engine
-go build
+go build ./src
 ```
 
 Check out the examples to see how it works.

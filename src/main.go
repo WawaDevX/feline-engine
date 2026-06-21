@@ -40,5 +40,6 @@ func main() {
 	}
 
 	fmt.Println("Usage: feline-engine --dev-test=<path-to-zip>")
+	fmt.Println("Note: if you just wanna test the engine you can find some examples at feline-engine/src/runtime/devtests ")
 	os.Exit(1)
 }
